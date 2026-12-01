@@ -18,7 +18,7 @@ CrossPromoKit enables seamless cross-promotion between your iOS apps using a rem
 - **Cache-First Loading**: A cache younger than 24 hours is served without a network request; a fetch falls back to Cache → Empty State
 - **Analytics Ready**: Delegate-based event tracking for impressions and taps
 - **Promo Rules**: Control which apps promote which with customizable rules
-- **Localization**: Localized UI strings in 7 languages plus localized catalog taglines
+- **Localization**: Localized UI strings in 8 languages plus localized catalog taglines
 - **Privacy Manifest**: Ships `PrivacyInfo.xcprivacy` — no tracking, no collected data
 - **Swift 6.0**: Full strict concurrency compliance with Sendable types
 
@@ -489,7 +489,7 @@ Two things are localized independently:
 - **Catalog content** (`tagline`) — supplied by your JSON, keyed by language code: `en` is required, `ko`, `ja`, `ar`, `de`, `es` and `th` are optional, and a missing match for the device locale falls back to English. `category` is *not* localized — it is a plain string rendered exactly as written, so showing different category text per language means serving separate catalogs.
 - **Built-in UI strings** (empty states, retry/cancel buttons, the App Store overlay error alert, the home-screen card, the legal notice alert, VoiceOver labels) — shipped inside the package as a String Catalog (`Sources/CrossPromoKit/Resources/Localizable.xcstrings`), so they stay localized regardless of the host app's bundle.
 
-Bundled UI languages: English (source), Korean, Japanese, Arabic, German, Spanish, Thai. Other locales fall back to English.
+Bundled UI languages: English (source), Korean, Japanese, Arabic, German, Spanish, Thai, French. Other locales fall back to English.
 
 To add a language, open `Localizable.xcstrings` in Xcode, add the locale, and translate the entries — no code changes are needed.
 

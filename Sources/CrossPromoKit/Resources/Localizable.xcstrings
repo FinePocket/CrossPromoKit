@@ -46,6 +46,12 @@
             "state" : "translated",
             "value" : "%1$@: %2$@ %3$@"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ : %2$@. %3$@"
+          }
         }
       }
     },
@@ -93,6 +99,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "แอปอื่นจาก FinePocket"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus de FinePocket"
           }
         }
       }
@@ -142,6 +154,12 @@
             "state" : "translated",
             "value" : "รับ"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obtenir"
+          }
         }
       }
     },
@@ -189,6 +207,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ซ่อน"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer"
           }
         }
       }
@@ -238,6 +262,12 @@
             "state" : "translated",
             "value" : "ยกเลิก"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
         }
       }
     },
@@ -285,6 +315,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ลองอีกครั้ง"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réessayer"
           }
         }
       }
@@ -334,6 +370,12 @@
             "state" : "translated",
             "value" : "แอปใหม่จะแสดงที่นี่เมื่อพร้อมใช้งาน"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les nouvelles apps apparaîtront ici dès qu’elles seront disponibles."
+          }
         }
       }
     },
@@ -381,6 +423,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ยังไม่มีแอป"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore d’apps"
           }
         }
       }
@@ -430,6 +478,12 @@
             "state" : "translated",
             "value" : "รายการแอปจะโหลดเมื่อคุณกลับมาออนไลน์"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La liste des apps se chargera dès que vous serez de nouveau en ligne."
+          }
         }
       }
     },
@@ -477,6 +531,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "คุณออฟไลน์อยู่"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vous êtes hors ligne"
           }
         }
       }
@@ -526,6 +586,12 @@
             "state" : "translated",
             "value" : "ปิด"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermer"
+          }
         }
       }
     },
@@ -573,6 +639,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "โปรดดูว่ามีอะไรเปลี่ยนแปลง"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prenez un instant pour voir ce qui a changé."
           }
         }
       }
@@ -622,6 +694,12 @@
             "state" : "translated",
             "value" : "อัปเดตข้อกำหนดและนโยบายความเป็นส่วนตัวแล้ว"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conditions et politique de confidentialité mises à jour"
+          }
         }
       }
     },
@@ -669,6 +747,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "อัปเดตนโยบายความเป็นส่วนตัวแล้ว"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Politique de confidentialité mise à jour"
           }
         }
       }
@@ -718,6 +802,12 @@
             "state" : "translated",
             "value" : "อัปเดตข้อกำหนดการใช้งานแล้ว"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conditions d’utilisation mises à jour"
+          }
         }
       }
     },
@@ -765,6 +855,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "อัปเดตแล้ว"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mis à jour"
           }
         }
       }
@@ -814,6 +910,12 @@
             "state" : "translated",
             "value" : "ดูนโยบายความเป็นส่วนตัว"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voir la politique de confidentialité"
+          }
         }
       }
     },
@@ -861,6 +963,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ดูข้อกำหนดการใช้งาน"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voir les conditions d’utilisation"
           }
         }
       }
@@ -910,6 +1018,12 @@
             "state" : "translated",
             "value" : "ไม่สามารถแสดง App Store ในแอปได้ ต้องการเปิดในแอป App Store แทนไหม"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’App Store n’a pas pu s’afficher dans l’app. L’ouvrir plutôt dans l’app App Store ?"
+          }
         }
       }
     },
@@ -957,6 +1071,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "เปิดใน App Store"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir dans l’App Store"
           }
         }
       }
@@ -1006,6 +1126,12 @@
             "state" : "translated",
             "value" : "เปิด App Store ไม่ได้"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’ouvrir l’App Store"
+          }
         }
       }
     },
@@ -1054,6 +1180,12 @@
             "state" : "translated",
             "value" : "เปิดแอปนี้ใน App Store"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvre cette app dans l’App Store"
+          }
         }
       }
     },
@@ -1101,6 +1233,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@, หมวด %2$@, %3$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, catégorie %2$@, %3$@"
           }
         }
       }

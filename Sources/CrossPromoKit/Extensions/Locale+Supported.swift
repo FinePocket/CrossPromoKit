@@ -10,6 +10,7 @@ extension Locale {
         case german = "de"
         case spanish = "es"
         case thai = "th"
+        case french = "fr"
     }
 
     /// Returns the current device's supported language, defaulting to English.

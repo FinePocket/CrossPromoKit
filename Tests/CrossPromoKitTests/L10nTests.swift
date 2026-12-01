@@ -82,7 +82,8 @@ struct L10nTests {
         "ar": ["الشبكة", "الاتصال", "تعذر التحميل"],
         "de": ["netzwerk", "verbindung", "nicht laden"],
         "es": ["red", "conexión", "no se pudo cargar"],
-        "th": ["เครือข่าย", "การเชื่อมต่อ", "โหลดไม่ได้"]
+        "th": ["เครือข่าย", "การเชื่อมต่อ", "โหลดไม่ได้"],
+        "fr": ["réseau", "connexion", "impossible de charger"]
     ]
 
     @Test("the no-apps copy does not blame the network, and differs from the offline copy")

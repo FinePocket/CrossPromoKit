@@ -13,7 +13,9 @@ struct LocaleSupportedTests {
         ("ar_SA", .arabic),
         ("de_DE", .german),
         ("es_ES", .spanish),
-        ("th_TH", .thai)
+        ("th_TH", .thai),
+        ("fr_FR", .french),
+        ("fr_CA", .french)
     ])
     func mapsSupportedIdentifiers(identifier: String, expected: Locale.SupportedLanguage) {
         #expect(Locale(identifier: identifier).supportedLanguage == expected)
@@ -21,7 +23,7 @@ struct LocaleSupportedTests {
     }
 
     @Test("Falls back to English for unsupported languages", arguments: [
-        "fr_FR", "it_IT", "zh_Hans_CN", "pt_BR"
+        "it_IT", "zh_Hans_CN", "pt_BR"
     ])
     func fallsBackToEnglish(identifier: String) {
         let locale = Locale(identifier: identifier)
@@ -36,8 +38,8 @@ struct LocaleSupportedTests {
         #expect(Locale(identifier: "ko_KP").supportedLanguage == .korean)
     }
 
-    @Test("SupportedLanguage covers exactly en/ko/ja/ar/de/es/th")
+    @Test("SupportedLanguage covers exactly en/ko/ja/ar/de/es/th/fr")
     func allCasesAreStable() {
-        #expect(Set(Locale.SupportedLanguage.allCases.map(\.rawValue)) == ["en", "ko", "ja", "ar", "de", "es", "th"])
+        #expect(Set(Locale.SupportedLanguage.allCases.map(\.rawValue)) == ["en", "ko", "ja", "ar", "de", "es", "th", "fr"])
     }
 }
